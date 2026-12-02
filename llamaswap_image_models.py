@@ -145,10 +145,10 @@ _PALETTE = "\U0001F3A8"
 _FLAGS = 'Optional inline flags: --steps 30  --size 1216x832  --seed 7  --denoise 0.7  --neg "blurry, low quality".'
 
 DEFAULT_MODELS = [
-    {"id": "flux-klein", "name": "FLUX.2 Klein (fastest, ~3-5 min)", "icon": _PALETTE,
+    {"id": "flux-klein", "name": "FLUX.2 Klein (fastest, ~1 min)", "icon": _PALETTE,
      "backend": "comfyui", "upstream": "comfyui", "template": "flux2",
      "files": {"unet": "flux-2-klein-4b-Q4_K_M.gguf", "clip": "qwen_3_4b_fp4_flux2.safetensors", "vae": "flux2-vae.safetensors"},
-     "steps": 20, "guidance": 3.5,
+     "steps": 4, "guidance": 3.5,
      "description": "Fast everyday image model. Describe the picture you want (or attach an image). " + _FLAGS},
     {"id": "flux-dev", "name": "FLUX.2 Dev (higher quality, slow ~20 min)", "icon": _PALETTE,
      "backend": "comfyui", "upstream": "comfyui", "template": "flux2",
